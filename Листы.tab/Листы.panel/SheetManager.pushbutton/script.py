@@ -10,7 +10,7 @@
 # This program is distributed in the hope that it will be useful,
 # but WITHOUT ANY WARRANTY.
 #
-# Repository: https://github.com/ТВОЙ_ЛОГИН/SheetManager
+# Repository: https://github.com/Basil-93/SheetManager
 # Telegram: https://t.me/Basil_93
 # Channel: https://t.me/BasilARCH
 
