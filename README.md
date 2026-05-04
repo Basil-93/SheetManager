@@ -62,6 +62,7 @@
 
 - Autodesk Revit 2025.1
 - pyRevit 6.1.0
+Для работы плагина требуется установленный [pyRevit](https://github.com/pyrevitlabs/pyRevit)
 
 ## Установка через pyRevit
 
