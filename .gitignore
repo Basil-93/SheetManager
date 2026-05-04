@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Revit files
+*.rvt
+*.rfa
+*.rte
+*.rft
+*.slog
+
+# Logs and temp files
+*.log
+*.tmp
+*.bak
+*.old
+
+# IDE / editors
+.vscode/
+.idea/
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Archives
+*.zip
+*.rar
+*.7z
